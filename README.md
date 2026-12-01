@@ -2,6 +2,10 @@
 
 A personalized 44th birthday celebration website for **Vasanta Boddula**, made with love **from your Guddi son**.
 
+## 🌐 Live Website
+
+🎉 **[https://happy-birthday-mom-7fh8.netlify.app/](https://happy-birthday-mom-7fh8.netlify.app/)**
+
 ## ✨ Sections Included
 
 - **Hero Celebration:** Featured mountain family photo with a warm golden/terracotta theme and floating petals.
