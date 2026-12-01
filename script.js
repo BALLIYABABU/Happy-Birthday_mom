@@ -1,45 +1,27 @@
 document.addEventListener('DOMContentLoaded', function() {
 
-    // --- Live Age Counter ---
-    const birthDate = new Date('2006-08-14T00:00:00');
+    // --- 44th Birthday Milestone Display ---
     const countdownElement = document.getElementById('countdown');
-
-    function updateAge() {
-        const now = new Date();
-
-        let years = now.getFullYear() - birthDate.getFullYear();
-        let months = now.getMonth() - birthDate.getMonth();
-        let days = now.getDate() - birthDate.getDate();
-        let hours = now.getHours() - birthDate.getHours();
-        let minutes = now.getMinutes() - birthDate.getMinutes();
-        let seconds = now.getSeconds() - birthDate.getSeconds();
-
-        if (seconds < 0) { seconds += 60; minutes--; }
-        if (minutes < 0) { minutes += 60; hours--; }
-        if (hours < 0) { hours += 24; days--; }
-        if (days < 0) {
-            const prevMonth = new Date(now.getFullYear(), now.getMonth(), 0);
-            days += prevMonth.getDate();
-            months--;
-        }
-        if (months < 0) { months += 12; years--; }
-
-        countdownElement.innerHTML = `${years}y ${months}m ${days}d <br> ${hours}h ${minutes}m ${seconds}s`;
+    if (countdownElement) {
+        countdownElement.innerHTML = '44 Wonderful Years &bull; Forever Our Guiding Light';
     }
-    setInterval(updateAge, 1000);
-    updateAge();
 
     // --- Initialize AOS (Animate on Scroll) ---
-    AOS.init({
-        duration: 800,
-        once: true,
-    });
+    if (typeof AOS !== 'undefined') {
+        AOS.init({
+            duration: 800,
+            once: true,
+        });
+    }
 
     // --- Initialize LightGallery ---
-    lightGallery(document.getElementById('lightgallery'), {
-        speed: 500,
-        download: false
-    });
+    const galleryElement = document.getElementById('lightgallery');
+    if (galleryElement && typeof lightGallery !== 'undefined') {
+        lightGallery(galleryElement, {
+            speed: 500,
+            download: false
+        });
+    }
 
     // --- Hall of Fame Scroller ---
     const scroller = document.getElementById('hall-of-fame-scroller');
@@ -47,45 +29,26 @@ document.addEventListener('DOMContentLoaded', function() {
     const scrollRightBtn = document.getElementById('scroll-right-btn');
     if (scroller && scrollLeftBtn && scrollRightBtn) {
         const card = scroller.querySelector('.snap-center');
-        const cardWidth = card.offsetWidth + parseInt(getComputedStyle(card.parentElement).gap);
+        if (card) {
+            const gap = parseInt(getComputedStyle(card.parentElement).gap, 10) || 24;
+            const getStepWidth = () => card.offsetWidth + gap;
 
-        scrollRightBtn.addEventListener('click', () => {
-            scroller.scrollBy({ left: cardWidth, behavior: 'smooth' });
-        });
-        scrollLeftBtn.addEventListener('click', () => {
-            scroller.scrollBy({ left: -cardWidth, behavior: 'smooth' });
-        });
+            scrollRightBtn.addEventListener('click', () => {
+                scroller.scrollBy({ left: getStepWidth(), behavior: 'smooth' });
+            });
+            scrollLeftBtn.addEventListener('click', () => {
+                scroller.scrollBy({ left: -getStepWidth(), behavior: 'smooth' });
+            });
+        }
     }
 
-    // --- Video Uploader ---
-    const videoUploadInput = document.getElementById('video-upload');
-    const videoPlayer = document.getElementById('video-player');
-    const videoUploadLabel = document.getElementById('video-upload-label');
-
-    if(videoUploadInput && videoPlayer && videoUploadLabel) {
-        videoUploadLabel.addEventListener('click', () => {
-            videoUploadInput.click();
-        });
-
-        videoUploadInput.addEventListener('change', (event) => {
-            const file = event.target.files[0];
-            if (file) {
-                const videoURL = URL.createObjectURL(file);
-                videoPlayer.src = videoURL;
-                videoPlayer.classList.remove('hidden');
-                videoUploadLabel.classList.add('hidden');
-                videoPlayer.play();
-            }
-        });
-    }
-
-
-    // --- Sakura Petal Animation ---
+    // --- Warm Golden & Marigold Petal Animation ---
     const canvas = document.getElementById('sakura-canvas');
     if (canvas) {
         const ctx = canvas.getContext('2d');
         let petals = [];
-        const numPetals = 50;
+        const numPetals = 40;
+        const warmColors = ['#F4A261', '#E9C46A', '#E76F51', '#F6BD60', '#F28482'];
 
         function resizeCanvas() {
             canvas.width = window.innerWidth;
@@ -97,39 +60,44 @@ document.addEventListener('DOMContentLoaded', function() {
         function Petal() {
             this.x = Math.random() * canvas.width;
             this.y = Math.random() * canvas.height * 2 - canvas.height;
-            this.w = 25 + Math.random() * 15;
-            this.h = 20 + Math.random() * 10;
-            this.opacity = this.w / 40;
-            this.flip = Math.random();
-            this.xSpeed = 1.5 + Math.random() * 2;
-            this.ySpeed = 1 + Math.random() * 1;
-            this.flipSpeed = Math.random() * 0.03;
+            this.w = 18 + Math.random() * 14;
+            this.h = 14 + Math.random() * 10;
+            this.opacity = 0.28 + Math.random() * 0.35;
+            this.color = warmColors[Math.floor(Math.random() * warmColors.length)];
+            this.xSpeed = 1.0 + Math.random() * 1.5;
+            this.ySpeed = 0.8 + Math.random() * 1.0;
         }
 
         Petal.prototype.draw = function() {
             if (this.y > canvas.height || this.x > canvas.width) {
                 this.x = -this.w;
                 this.y = Math.random() * canvas.height * 2 - canvas.height;
-                this.xSpeed = 1.5 + Math.random() * 2;
-                this.ySpeed = 1 + Math.random() * 1;
-                this.flip = Math.random();
+                this.xSpeed = 1.0 + Math.random() * 1.5;
+                this.ySpeed = 0.8 + Math.random() * 1.0;
             }
             ctx.globalAlpha = this.opacity;
             ctx.beginPath();
             ctx.moveTo(this.x, this.y);
-            ctx.bezierCurveTo(this.x + this.w / 2, this.y - this.h / 2, this.x + this.w, this.y, this.x + this.w / 2, this.y + this.h / 2);
-            ctx.bezierCurveTo(this.x, this.y + this.h, this.x - this.w / 2, this.y, this.x, this.y);
+            ctx.bezierCurveTo(
+                this.x + this.w / 2, this.y - this.h / 2,
+                this.x + this.w, this.y,
+                this.x + this.w / 2, this.y + this.h / 2
+            );
+            ctx.bezierCurveTo(
+                this.x, this.y + this.h,
+                this.x - this.w / 2, this.y,
+                this.x, this.y
+            );
             ctx.closePath();
-            ctx.fillStyle = '#FFB7C5';
+            ctx.fillStyle = this.color;
             ctx.fill();
-        }
+        };
 
         Petal.prototype.update = function() {
             this.x += this.xSpeed;
             this.y += this.ySpeed;
-            this.flip += this.flipSpeed;
             this.draw();
-        }
+        };
 
         function createPetals() {
             petals = [];
@@ -140,9 +108,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         function animate() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
-            petals.forEach(petal => {
-                petal.update();
-            });
+            petals.forEach(petal => petal.update());
             requestAnimationFrame(animate);
         }
 
@@ -150,4 +116,3 @@ document.addEventListener('DOMContentLoaded', function() {
         animate();
     }
 });
-

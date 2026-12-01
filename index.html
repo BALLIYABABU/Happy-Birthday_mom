@@ -3,170 +3,222 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Birthday, [Enter Name of your loved one]!</title>
+  <title>Happy 44th Birthday, Vasanta Boddula!</title>
 
-  <!-- This script pulls in Tailwind CSS for styling -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- These are for the animations and photo gallery -->
+  <!-- Animations & LightGallery -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/css/lightgallery.min.css" />
 
-  <!-- Google Fonts for the Anime look -->
+  <!-- Warm Editorial Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Link to your new external CSS file -->
+  <!-- Custom Warm Styles -->
   <link rel="stylesheet" href="style.css">
-  <!-- IMPORTANT: Replace with a real image link after you upload it -->
-  <meta property="og:image" content="https://placehold.co/1200x630/87CEEB/FFFFFF?text=A+Surprise+For+[Name]">
+  <meta property="og:title" content="Happy 44th Birthday, Vasanta Boddula!">
+  <meta property="og:description" content="A heartfelt 44th birthday celebration for Mom — from your Guddi son.">
+  <meta property="og:image" content="img/photo-15.jpg">
 </head>
-<body>
-<!-- Canvas for the falling cherry blossoms -->
+<body class="warm-body">
+<!-- Canvas for warm floating golden petals -->
 <canvas id="sakura-canvas"></canvas>
 
 <!-- Section 1: Hero Welcome -->
 <header class="h-screen relative flex items-center justify-center text-white overflow-hidden">
-  <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-[-1]">
-    <source src="img/sa.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
+  <img
+    src="img/photo-15.jpg"
+    alt="Vasanta Boddula and family in the mountains"
+    class="hero-bg-image absolute top-0 left-0 w-full h-full object-cover object-center z-[-2]"
+  >
 
-  <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+  <div class="hero-warm-overlay absolute inset-0 z-[-1]"></div>
 
-  <div class="text-center z-10 p-4" data-aos="fade-in" data-aos-duration="1500">
-    <h1 class="text-5xl md:text-7xl font-anime drop-shadow-lg">Happy Birthday, [Enter Name of your loved one]!</h1>
-    <p class="mt-4 text-xl font-semibold">Celebrating a wonderful journey of...[in background you can add video or photos of your loved one]</p>
-    <div id="countdown" class="mt-6 text-2xl font-semibold tracking-widest leading-relaxed"></div>
+  <div class="text-center z-10 p-6 max-w-4xl mx-auto" data-aos="fade-in" data-aos-duration="1500">
+    <span class="inline-block px-5 py-2 mb-6 rounded-full text-sm md:text-base font-medium tracking-widest uppercase warm-pill">
+      44th Birthday Celebration
+    </span>
+    <h1 class="text-4xl sm:text-5xl md:text-7xl font-warm-display drop-shadow-lg leading-tight">
+      Happy Birthday, Vasanta Boddula!
+    </h1>
+    <p class="mt-4 text-lg md:text-2xl font-light text-amber-100 drop-shadow">
+      Celebrating 44 radiant years of love, strength, and warmth — Happy 44th Birthday, Mom!
+    </p>
+    <div id="countdown" class="mt-8 inline-block px-6 py-3 rounded-2xl warm-glass-badge text-lg md:text-xl font-medium tracking-wide">
+      44 Wonderful Years &bull; Our Guiding Light
+    </div>
+    <div class="mt-10">
+      <a href="#letter" class="inline-flex items-center gap-2 px-7 py-3 rounded-full warm-cta font-medium shadow-lg transition-transform hover:scale-105">
+        Read Your Birthday Message
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </a>
+    </div>
   </div>
 </header>
 
 <!-- Main Content -->
-<main class="container mx-auto p-6 md:p-12">
+<main class="container mx-auto px-6 py-10 md:px-12 relative z-10">
 
   <!-- Section 2: A Letter For You -->
-  <section class="my-16 md:my-24 max-w-3xl mx-auto text-center" data-aos="fade-up">
-    <h2 class="text-4xl md:text-5xl font-anime text-sakura mb-8 drop-shadow-sm">A Special Message For You</h2>
-    <div class="text-left text-lg leading-relaxed space-y-4 bg-white p-8 rounded-lg shadow-lg">
-      <!-- TODO: Write your personal letter here -->
-      <p>Hey [Enter Name of your loved one],</p>
-      <p>Wish you a very Happy Birthday [Enter Name of your loved one]! May god fulfil all your wishes, you have an endless supply of happy days and your dreams turns into reality, A life surrounded with pets and life that will become a manga </p>
-      <p>Thankyou for always being so kind and reason behind everyone smile, Always connected to your roots , A true friend to everyone, You always be yourself and that's your vibe We all are very lucky, we are not in city of gems still we found a real gem.</p>
-      <p class="text-right mt-8">
-        Regards<br>
+  <section id="letter" class="my-16 md:my-24 max-w-3xl mx-auto text-center" data-aos="fade-up">
+    <p class="uppercase tracking-widest text-sm font-semibold text-terracotta mb-2">From the Heart</p>
+    <h2 class="text-4xl md:text-5xl font-warm-display text-warm-heading mb-8 drop-shadow-sm">
+      A Special Message For You
+    </h2>
+    <div class="text-left text-lg leading-relaxed space-y-5 warm-letter-card p-8 md:p-10 rounded-2xl shadow-xl">
+      <p class="font-semibold text-xl text-terracotta">Dear Vasanta Mom,</p>
+      <p>
+        Happy Birthday, Mom! Thank you for being my constant source of love, strength, and unwavering support through every season of life. Everything good in me comes from your kindness, patience, and the endless sacrifices you’ve made to see me happy.
+      </p>
+      <p>
+        I am so endlessly grateful to have you as my mother and my best friend—I hope today brings you all the joy, peace, and celebration you so deeply deserve. I love you more than words could ever say!
+      </p>
+      <p class="text-right mt-8 pt-4 border-t border-amber-200/80 font-medium text-warm-heading">
+        With endless love,<br>
+        <span class="font-warm-display italic text-2xl text-terracotta">From your Guddi son</span>
       </p>
     </div>
   </section>
 
   <!-- Section 3: The Timeline -->
   <section class="my-16 md:my-24">
-    <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">Your Story Arc</h2>
-    <div class="space-y-16">
+    <div class="text-center mb-14" data-aos="fade-up">
+      <p class="uppercase tracking-widest text-sm font-semibold text-terracotta mb-2">Through the Years</p>
+      <h2 class="text-4xl md:text-5xl font-warm-display text-warm-heading">Your Story &amp; Our Memories</h2>
+    </div>
+
+    <div class="space-y-16 max-w-5xl mx-auto">
       <!-- Timeline Item 1 -->
-      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
-        <!-- TODO: Replace with your photo -->
-        <img src="img/img1.png" alt="Add photo 1" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white"> <!--replce img1.png with name of your img-->
-        <div class="text-center md:text-left">
-          <!-- TODO: Customize the date and story -->
-          <h3 class="text-2xl font-anime text-sakura">Our first Meeting</h3>
-          <p class="mt-2 text-lg">Write your Story here</p>
-            <br>
+      <div class="flex flex-col md:flex-row items-center gap-8 warm-story-card p-6 rounded-2xl shadow-md" data-aos="fade-right">
+        <img src="img/photo-10.jpg" alt="Throwback family adventure on the hilltop" class="w-full md:w-1/2 h-72 md:h-80 object-cover object-center rounded-xl shadow-lg border-4 border-amber-50">
+        <div class="text-center md:text-left md:w-1/2">
+          <span class="text-xs uppercase tracking-widest font-semibold text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Chapter 1</span>
+          <h3 class="text-2xl md:text-3xl font-warm-display text-terracotta mt-3">Our Greatest Protector &amp; Guide</h3>
+          <p class="mt-3 text-lg leading-relaxed">
+            From childhood adventures and hilltop explorations to every step we took growing up, you always kept us close, safe, and smiling.
+          </p>
         </div>
       </div>
+
       <!-- Timeline Item 2 -->
-      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
-        <!-- TODO: Replace with your photo -->
-        <img src="img/img2.png" alt="Add photo 2" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-        <div class="text-center md:text-right">
-          <!-- TODO: Customize the date and story -->
-          <h3 class="text-2xl font-anime text-sakura">Part 2</h3>
-          <p class="mt-2 text-lg">Message 2</p>
-         <br>
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8 warm-story-card p-6 rounded-2xl shadow-md" data-aos="fade-left">
+        <img src="img/photo-11.jpg" alt="Cozy family reading moment at home" class="w-full md:w-1/2 h-72 md:h-80 object-cover object-center rounded-xl shadow-lg border-4 border-amber-50">
+        <div class="text-center md:text-right md:w-1/2">
+          <span class="text-xs uppercase tracking-widest font-semibold text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Chapter 2</span>
+          <h3 class="text-2xl md:text-3xl font-warm-display text-terracotta mt-3">Warmth in Every Ordinary Day</h3>
+          <p class="mt-3 text-lg leading-relaxed">
+            Whether sharing books, laughing together indoors, or cheering us on in small everyday moments, you turned our house into the warmest home.
+          </p>
         </div>
       </div>
-      <!-- Timeline Item 3 (NEW) -->
-      <div class="flex flex-col md:flex-row items-center gap-8" data-aos="fade-right">
-        <img src="img/img3.png" alt="Add photo 3" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-        <div class="text-center md:text-left">
-          <h3 class="text-2xl font-anime text-sakura">Part3</h3>
-          <p class="mt-2 text-lg">Message3</p>
-         <br>
+
+      <!-- Timeline Item 3 -->
+      <div class="flex flex-col md:flex-row items-center gap-8 warm-story-card p-6 rounded-2xl shadow-md" data-aos="fade-right">
+        <img src="img/photo-04.jpg" alt="Mom celebrating a proud milestone with the white SUV" class="w-full md:w-1/2 h-72 md:h-80 object-cover object-center rounded-xl shadow-lg border-4 border-amber-50">
+        <div class="text-center md:text-left md:w-1/2">
+          <span class="text-xs uppercase tracking-widest font-semibold text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Chapter 3</span>
+          <h3 class="text-2xl md:text-3xl font-warm-display text-terracotta mt-3">Proud Milestones Together</h3>
+          <p class="mt-3 text-lg leading-relaxed">
+            Every achievement feels twice as bright when you are standing right beside it—your patience and hard work paved the way for all our dreams.
+          </p>
         </div>
       </div>
-      <!-- Timeline Item 4 (NEW) -->
-      <div class="flex flex-col md:flex-row-reverse items-center gap-8" data-aos="fade-left">
-        <img src="img/img4.png" alt="Add photo4" class="w-full md:w-1/2 rounded-lg shadow-xl border-4 border-white">
-        <div class="text-center md:text-right">
-          <h3 class="text-2xl font-anime text-sakura">Part 4</h3>
-          <p class="mt-2 text-lg">Message 4</p>
-            <br>
+
+      <!-- Timeline Item 4 -->
+      <div class="flex flex-col md:flex-row-reverse items-center gap-8 warm-story-card p-6 rounded-2xl shadow-md" data-aos="fade-left">
+        <img src="img/photo-05.jpg" alt="Warm hug between Mom and her son" class="w-full md:w-1/2 h-72 md:h-96 object-cover object-top rounded-xl shadow-lg border-4 border-amber-50">
+        <div class="text-center md:text-right md:w-1/2">
+          <span class="text-xs uppercase tracking-widest font-semibold text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Chapter 4</span>
+          <h3 class="text-2xl md:text-3xl font-warm-display text-terracotta mt-3">My Mother, My Best Friend</h3>
+          <p class="mt-3 text-lg leading-relaxed">
+            No matter how many years pass, a hug from you still fixes everything. Here’s to your 44th year being filled with peace, laughter, and love!
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 4: Your Favourite Photos of your loved Ones (NEW SECTION) -->
+  <!-- Section 4: Hall of Fame -->
   <section class="my-16 md:my-24">
-    <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">Hall of Fame</h2>
+    <div class="text-center mb-12" data-aos="fade-up">
+      <p class="uppercase tracking-widest text-sm font-semibold text-terracotta mb-2">All Things Vasanta</p>
+      <h2 class="text-4xl md:text-5xl font-warm-display text-warm-heading">Hall of Fame</h2>
+    </div>
+
     <div class="relative">
       <!-- Scroll Buttons -->
-      <button id="scroll-left-btn" class="absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-white/80 hover:bg-white rounded-full p-2 shadow-md transition-opacity opacity-0 md:opacity-100">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-sakura" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+      <button id="scroll-left-btn" aria-label="Scroll left" class="absolute left-0 top-1/2 -translate-y-1/2 z-20 bg-amber-50/90 hover:bg-white rounded-full p-2.5 shadow-md transition-opacity opacity-0 md:opacity-100 border border-amber-200">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-terracotta" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
       </button>
-      <button id="scroll-right-btn" class="absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-white/80 hover:bg-white rounded-full p-2 shadow-md transition-opacity opacity-0 md:opacity-100">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-sakura" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+      <button id="scroll-right-btn" aria-label="Scroll right" class="absolute right-0 top-1/2 -translate-y-1/2 z-20 bg-amber-50/90 hover:bg-white rounded-full p-2.5 shadow-md transition-opacity opacity-0 md:opacity-100 border border-amber-200">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-terracotta" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
       </button>
 
       <!-- Scrollable Container -->
       <div id="hall-of-fame-scroller" class="flex overflow-x-auto scroll-smooth snap-x snap-mandatory scrollbar-hide p-4 -mx-4">
-        <div class="flex snap-x snap-mandatory gap-8">
-          <!--  Card 1 -->
+        <div class="flex snap-x snap-mandatory gap-6">
+          <!-- Card 1: Biryani -->
           <div class="snap-center flex-shrink-0 w-10/12 sm:w-1/2 md:w-1/3 lg:w-1/4" data-aos="fade-up" data-aos-delay="100">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center h-full">
-              <img src="img/image1.png" alt="Photo 1" class="w-full h-80 object-cover rounded-md mb-4"> 
-              <h3 class="text-2xl font-anime text-sakura">Photo 1</h3>
-              <p class="mt-2">"Caption 1”"</p>
+            <div class="warm-card p-5 rounded-2xl shadow-lg text-center h-full flex flex-col">
+              <img src="img/photo-14.jpg" alt="Mom smiling on a colorful Shikara boat" class="w-full h-80 object-cover object-top rounded-xl mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-700">#1 Comfort Dish</span>
+              <h3 class="text-2xl font-warm-display text-terracotta mt-1">Biryani Lover</h3>
+              <p class="mt-2 text-sm md:text-base">"Nothing makes Mom smile faster than a steaming, aromatic plate of her all-time favorite: Biryani!"</p>
             </div>
           </div>
-          <!--  Card 2 -->
+
+          <!-- Card 2: Inside Joke - Guddi Son -->
           <div class="snap-center flex-shrink-0 w-10/12 sm:w-1/2 md:w-1/3 lg:w-1/4" data-aos="fade-up" data-aos-delay="200">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center h-full">
-              <img src="img/image2.png" alt="Photo 2" class="w-full h-80 object-cover rounded-md mb-4">
-              <h3 class="text-2xl font-anime text-sakura">Photo 2</h3>
-              <p class="mt-2">"Caption 2"</p>
+            <div class="warm-card p-5 rounded-2xl shadow-lg text-center h-full flex flex-col">
+              <img src="img/photo-05.jpg" alt="Mom hugging her son warmly" class="w-full h-80 object-cover object-top rounded-xl mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-700">Official Signature</span>
+              <h3 class="text-2xl font-warm-display text-terracotta mt-1">From Your Guddi Son</h3>
+              <p class="mt-2 text-sm md:text-base">"Signed, sealed, and delivered with endless love (and a little mischief) — from your Guddi son!"</p>
             </div>
           </div>
-          <!--  Card 3 -->
+
+          <!-- Card 3: Playful Spirit -->
           <div class="snap-center flex-shrink-0 w-10/12 sm:w-1/2 md:w-1/3 lg:w-1/4" data-aos="fade-up" data-aos-delay="300">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center h-full">
-              <img src="img/image3.png" alt="Photo 3" class="w-full h-80 object-cover rounded-md mb-4">
-              <h3 class="text-2xl font-anime text-sakura">Photo 3</h3>
-              <p class="mt-2">"Caption 3"</p>
+            <div class="warm-card p-5 rounded-2xl shadow-lg text-center h-full flex flex-col">
+              <img src="img/photo-01.jpg" alt="Playful filtered selfie of Mom" class="w-full h-80 object-cover object-top rounded-xl mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-700">Forever Young</span>
+              <h3 class="text-2xl font-warm-display text-terracotta mt-1">Cutest Selfie Queen</h3>
+              <p class="mt-2 text-sm md:text-base">"Turning 44 with the brightest heart, playful filters, and a smile that lights up every room."</p>
             </div>
           </div>
-          <!--  Card 4 -->
+
+          <!-- Card 4: Adventure Driver -->
           <div class="snap-center flex-shrink-0 w-10/12 sm:w-1/2 md:w-1/3 lg:w-1/4" data-aos="fade-up" data-aos-delay="400">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center h-full">
-              <img src="img/image4.png" alt="Photo 4" class="w-full h-80 object-cover rounded-md mb-4">
-              <h3 class="text-2xl font-anime text-sakura">Photo 4</h3>
-              <p class="mt-2">"Caption 4"</p>
+            <div class="warm-card p-5 rounded-2xl shadow-lg text-center h-full flex flex-col">
+              <img src="img/photo-07.jpg" alt="Mom sitting in a colorful Wonder Valley jeep" class="w-full h-80 object-cover object-top rounded-xl mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-700">Munnar Vibes</span>
+              <h3 class="text-2xl font-warm-display text-terracotta mt-1">Fearless Explorer</h3>
+              <p class="mt-2 text-sm md:text-base">"Always ready for the next road trip, mountain trail, and colorful adventure ahead."</p>
             </div>
           </div>
-          <!--  Card 5 -->
+
+          <!-- Card 5: Coolest Mom -->
           <div class="snap-center flex-shrink-0 w-10/12 sm:w-1/2 md:w-1/3 lg:w-1/4" data-aos="fade-up" data-aos-delay="500">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center h-full">
-              <img src="img/image5.png" alt="Photo 5" class="w-full h-80 object-cover rounded-md mb-4">
-              <h3 class="text-2xl font-anime text-sakura">Photo 5</h3>
-              <p class="mt-2">"Caption 5"</p>
+            <div class="warm-card p-5 rounded-2xl shadow-lg text-center h-full flex flex-col">
+              <img src="img/photo-08.jpg" alt="Mom and daughter in sunglasses laughing outdoors" class="w-full h-80 object-cover object-top rounded-xl mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-700">Pure Joy</span>
+              <h3 class="text-2xl font-warm-display text-terracotta mt-1">Best Friend Energy</h3>
+              <p class="mt-2 text-sm md:text-base">"Matching shades, sunny laughter, and the coolest mom anyone could ever ask for."</p>
             </div>
           </div>
-          <!-- Card 6 -->
+
+          <!-- Card 6: Misty Forest Laughs -->
           <div class="snap-center flex-shrink-0 w-10/12 sm:w-1/2 md:w-1/3 lg:w-1/4" data-aos="fade-up" data-aos-delay="600">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center h-full">
-              <img src="img/image6.png" alt="Photo 6" class="w-full h-80 object-cover rounded-md mb-4">
-              <h3 class="text-2xl font-anime text-sakura">Photo 6</h3>
-              <p class="mt-2">"Caption 6"</p>
+            <div class="warm-card p-5 rounded-2xl shadow-lg text-center h-full flex flex-col">
+              <img src="img/photo-09.jpg" alt="Mom and daughter with a teal umbrella in a misty forest" class="w-full h-80 object-cover object-top rounded-xl mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-700">Unbreakable Bond</span>
+              <h3 class="text-2xl font-warm-display text-terracotta mt-1">Sunshine in the Rain</h3>
+              <p class="mt-2 text-sm md:text-base">"Even on the mistiest days, your warmth and laughter make everything feel golden."</p>
             </div>
           </div>
         </div>
@@ -174,71 +226,92 @@
     </div>
   </section>
 
-  <!-- Section 5: The Gallery -->
+  <!-- Section 5: The Gallery (All 15 Photos) -->
   <section class="my-16 md:my-24">
-    <h2 class="text-4xl md:text-5xl font-anime text-center mb-12" data-aos="fade-up">The Y.V.A. Collection</h2>
-    <p class="text-center text-lg -mt-8 mb-12">(Your Very-own Adventures)</p>
-    <div id="lightgallery" class="grid grid-cols-2 md:grid-cols-4 gap-4">
-      <a href="img/1.png" data-aos="zoom-in" class="block w-full h-48 md:h-64">
-        <img src="img/1.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 1">
+    <div class="text-center mb-12" data-aos="fade-up">
+      <p class="uppercase tracking-widest text-sm font-semibold text-terracotta mb-2">Captured Moments</p>
+      <h2 class="text-4xl md:text-5xl font-warm-display text-warm-heading">The Vasanta Collection</h2>
+      <p class="text-lg mt-2 text-amber-900/80">15 treasured memories — click any photo to view full size</p>
+    </div>
+
+    <div id="lightgallery" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+      <a href="img/photo-01.jpg" data-aos="zoom-in" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-01.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Playful selfie of Vasanta Mom">
       </a>
-      <a href="img/2.png" data-aos="zoom-in" data-aos-delay="100" class="block w-full h-48 md:h-64">
-        <img src="img/2.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 2">
+      <a href="img/photo-02.jpg" data-aos="zoom-in" data-aos-delay="50" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-02.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Mom and daughter smiling selfie">
       </a>
-      <a href="img/3.png" data-aos="zoom-in" data-aos-delay="200" class="block w-full h-48 md:h-64">
-        <img src="img/3.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 3">
+      <a href="img/photo-03.jpg" data-aos="zoom-in" data-aos-delay="100" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-03.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Mom smiling in sunglasses on a road trip">
       </a>
-      <a href="img/4.png" data-aos="zoom-in" data-aos-delay="300" class="block w-full h-48 md:h-64">
-        <img src="img/4.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 4">
+      <a href="img/photo-04.jpg" data-aos="zoom-in" data-aos-delay="150" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-04.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-center" alt="Mom next to the brand new white car">
       </a>
-      <!-- Second Row of Photos -->
-      <a href="img/5.png" data-aos="zoom-in" data-aos-delay="400" class="block w-full h-48 md:h-64">
-        <img src="img/5.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 5">
+      <a href="img/photo-05.jpg" data-aos="zoom-in" data-aos-delay="200" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-05.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Warm hug between Mom and son">
       </a>
-      <a href="img/6.png" data-aos="zoom-in" data-aos-delay="500" class="block w-full h-48 md:h-64">
-        <img src="img/6.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 6">
+      <a href="img/photo-06.jpg" data-aos="zoom-in" data-aos-delay="250" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-06.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-center" alt="Mom overlooking green mountain hills">
       </a>
-      <a href="img/7.png" data-aos="zoom-in" data-aos-delay="600" class="block w-full h-48 md:h-64">
-        <img src="img/7.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 7">
+      <a href="img/photo-07.jpg" data-aos="zoom-in" data-aos-delay="300" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-07.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Mom in the colorful Wonder Valley jeep">
       </a>
-      <a href="img/8.png" data-aos="zoom-in" data-aos-delay="700" class="block w-full h-48 md:h-64">
-        <img src="img/8.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 8">
+      <a href="img/photo-08.jpg" data-aos="zoom-in" data-aos-delay="350" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-08.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Mom and daughter in sunglasses on the lawn">
       </a>
-      <!-- Third Row of Photos -->
-      <a href="img/9.png" data-aos="zoom-in" data-aos-delay="800" class="block w-full h-48 md:h-64">
-        <img src="img/9.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 9">
+      <a href="img/photo-09.jpg" data-aos="zoom-in" data-aos-delay="400" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-09.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Mom and daughter under a teal umbrella in the misty woods">
       </a>
-      <a href="img/10.png" data-aos="zoom-in" data-aos-delay="900" class="block w-full h-48 md:h-64">
-        <img src="img/10.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 10">
+      <a href="img/photo-10.jpg" data-aos="zoom-in" data-aos-delay="450" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-10.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Throwback family photo on a hilltop">
       </a>
-      <a href="img/11.png" data-aos="zoom-in" data-aos-delay="1000" class="block w-full h-48 md:h-64">
-        <img src="img/11.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 11">
+      <a href="img/photo-11.jpg" data-aos="zoom-in" data-aos-delay="500" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-11.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Cozy throwback selfie at home">
       </a>
-      <a href="img/12.png" data-aos="zoom-in" data-aos-delay="1100" class="block w-full h-48 md:h-64">
-        <img src="img/12.png" class="rounded-lg shadow-lg hover:scale-105 transition-transform duration-300 w-full h-full object-cover border-4 border-white" alt="Memory 12">
+      <a href="img/photo-12.jpg" data-aos="zoom-in" data-aos-delay="550" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-12.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-center" alt="Mom and daughter relaxing by a waterfall">
+      </a>
+      <a href="img/photo-13.jpg" data-aos="zoom-in" data-aos-delay="600" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-13.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-center" alt="Fun car selfie with Mom smiling">
+      </a>
+      <a href="img/photo-14.jpg" data-aos="zoom-in" data-aos-delay="650" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-14.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-top" alt="Mom on a colorful Shikara boat ride">
+      </a>
+      <a href="img/photo-15.jpg" data-aos="zoom-in" data-aos-delay="700" class="block w-full h-48 md:h-56 overflow-hidden rounded-xl shadow-lg border-4 border-amber-50">
+        <img src="img/photo-15.jpg" class="hover:scale-105 transition-transform duration-300 w-full h-full object-cover object-center" alt="Family horseback adventure in the mountains">
       </a>
     </div>
   </section>
 
-    <!-- Section 6: Finale -->
-    <section class="my-16 md:my-24" data-aos="fade-up">
-        <h2 class="text-4xl md:text-5xl font-anime text-center mb-4">Happy Birthday [Enter Name of your loved one]</h2>
-        <div class="max-w-4xl mx-auto rounded-lg shadow-2xl overflow-hidden bg-navy">
-    </section>
+  <!-- Section 6: Finale -->
+  <section class="my-16 md:my-24" data-aos="fade-up">
+    <h2 class="text-4xl md:text-5xl font-warm-display text-center text-warm-heading mb-8">
+      Happy 44th Birthday, Vasanta Boddula!
+    </h2>
+    <div class="max-w-4xl mx-auto rounded-2xl shadow-2xl overflow-hidden bg-mahogany text-amber-50 p-8 md:p-12 text-center">
+      <p class="text-xl md:text-2xl font-warm-display text-amber-200">
+        May your 44th year be filled with endless peace, extra plates of hot Biryani, and smiles as bright as yours.
+      </p>
+      <p class="mt-4 text-amber-100/90 text-lg">
+        Thank you for everything you do, Mom. Today and every day, we celebrate you!
+      </p>
+      <p class="mt-6 text-amber-300 font-warm-display italic text-xl">
+        — Always with love, from your Guddi son
+      </p>
+    </div>
+  </section>
 
 </main>
 
 <!-- Footer -->
-<footer class="bg-navy text-white p-8 text-center">
-  <p>Enjoy your day to the fullest.</p>
-  <p class="text-sm opacity-70 mt-2">Hope you liked it...</p>
+<footer class="bg-mahogany text-amber-100 p-8 text-center relative z-10">
+  <p class="text-lg font-medium">Happy 44th Birthday, Vasanta Boddula — Enjoy your day to the fullest!</p>
+  <p class="text-sm text-amber-200/75 mt-2">Made with love from your Guddi son</p>
 </footer>
 
-<!-- These scripts are for the animations and photo gallery -->
+<!-- Scripts for animations and photo gallery -->
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
-
-<!-- Link to your new external JavaScript file -->
 <script src="script.js"></script>
 </body>
 </html>
